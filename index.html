@@ -5,7 +5,10 @@
     <title>Mohamed Suharavardhi — Portfolio</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Mohamed Suharavardhi, a Computer Science Engineering student passionate about thoughtful digital experiences.">
+    <!-- Favicon Configuration -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/FAVICON.png">
+    <link rel="apple-touch-icon" href="images/FAVICON.png">
     <!-- Google Fonts Preconnect & Stylesheet -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -441,10 +444,21 @@
         }
 
         if (shouldSkipIntro) {
-            /* ── Skip intro: remove overlay instantly, show hero ── */
-            introOverlay.style.display = 'none';
+            /* ── Skip intro: remove overlay instantly, show all hero elements ── */
+            if (introOverlay) introOverlay.remove();
             document.body.classList.remove('hero-intro-hidden');
-            gsap.set(heroBg, { opacity: 1, scale: 1 });
+            document.body.style.overflow = '';
+
+            const heroElements = [
+                heroBg,
+                document.querySelector('.hero-greeting'),
+                document.querySelector('.hero-name'),
+                document.querySelector('.hero-subtitle'),
+                document.querySelector('.hero-description'),
+                heroPortrait
+            ];
+
+            gsap.set(heroElements, { opacity: 1, scale: 1, y: 0, x: 0 });
 
         } else {
             /* ── Play the full cinematic intro ── */
@@ -459,7 +473,7 @@
             // ── Master Intro Timeline ──
             const introTl = gsap.timeline({
                 onComplete: () => {
-                    introOverlay.remove();
+                    if (introOverlay) introOverlay.remove();
                     document.body.style.overflow = '';
                 }
             });
