@@ -6,7 +6,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio of Mohamed Suharavardhi, a Computer Science Engineering student passionate about thoughtful digital experiences.">
-    <link rel="icon" type="image/webp" href="images/FAVICON.webp">
+    <!-- Google Fonts Preconnect & Stylesheet -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css?v=2.8">
 
     <!-- GSAP & ScrollTrigger CDN -->
@@ -409,7 +412,7 @@
             // Hero background subtle scale-in
             gsap.fromTo(heroBg,
                 { scale: 1.03, opacity: 0 },
-                { scale: 1, opacity: 1, duration: 2.5, ease: "power2.out" }
+                { scale: 1, opacity: 1, duration: 1.1, ease: "power2.out" }
             );
 
             // Staggered hero text elements
@@ -421,19 +424,19 @@
             ];
 
             gsap.fromTo(heroTextEls,
-                { opacity: 0, y: 28 },
+                { opacity: 0, y: 24 },
                 {
                     opacity: 1, y: 0,
-                    stagger: 0.25,
-                    duration: 1.8,
+                    stagger: 0.1,
+                    duration: 0.8,
                     ease: "power3.out"
                 }
             );
 
             // Hero portrait slide-in
             gsap.fromTo(heroPortrait,
-                { opacity: 0, x: -80, scale: 0.95 },
-                { opacity: 1, x: 0, scale: 1, duration: 2.2, ease: "power2.out", delay: 0.3 }
+                { opacity: 0, x: -60, scale: 0.96 },
+                { opacity: 1, x: 0, scale: 1, duration: 0.9, ease: "power2.out", delay: 0.1 }
             );
         }
 
@@ -465,7 +468,7 @@
                 // Phase 1: Glowing line draws across the center
                 .to(introLine, {
                     scaleX: 1,
-                    duration: 1.5,
+                    duration: 0.5,
                     ease: "power3.inOut"
                 }, 0)
                 
@@ -473,39 +476,39 @@
                 .to(introName, {
                     opacity: 1,
                     scale: 1,
-                    duration: 1.8,
+                    duration: 0.5,
                     ease: "power2.out"
-                }, 1.0)
+                }, 0.2)
                 
                 // Phase 3: The line expands vertically, panels split apart like a curtain
                 .to(introLine, {
                     scaleY: 0,
                     opacity: 0,
-                    duration: 0.8,
+                    duration: 0.3,
                     ease: "power2.in"
-                }, 2.5)
+                }, 0.7)
                 .to(introPanelTop, {
                     yPercent: -100,
-                    duration: 1.8,
+                    duration: 0.8,
                     ease: "power3.inOut"
-                }, 2.5)
+                }, 0.7)
                 .to(introPanelBottom, {
                     yPercent: 100,
-                    duration: 1.8,
+                    duration: 0.8,
                     ease: "power3.inOut"
-                }, 2.5)
+                }, 0.7)
                 
                 // Phase 4: Name slowly zooms in and fades out into the hero section
                 .to(introName, {
-                    scale: 1.15,
+                    scale: 1.1,
                     opacity: 0,
-                    letterSpacing: "0.3em",
-                    duration: 1.8,
+                    letterSpacing: "0.25em",
+                    duration: 0.6,
                     ease: "power2.inOut"
-                }, 2.5)
+                }, 0.7)
                 
-                // Start hero animations before panels are fully open
-                .call(startHeroAnimations, [], 3.4);
+                // Start hero animations early as panels begin opening
+                .call(startHeroAnimations, [], 0.8);
         }
 
         /* ═══════════════════════════════════════════

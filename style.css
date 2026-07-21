@@ -3,8 +3,6 @@
    Refinement Pass v5
    ============================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
-
 /* ── Reset & Base ─────────────────────────── */
 *, *::before, *::after {
   box-sizing: border-box;
@@ -183,8 +181,6 @@ body {
   margin-bottom: 1rem;
 
   opacity: 0;
-  animation: fadeInUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-  animation-delay: 0.2s;
 
   transition: color 0.3s ease-out, text-shadow 0.3s ease-out, transform 0.3s ease-out;
   will-change: transform, text-shadow;
@@ -207,8 +203,6 @@ body {
   margin-bottom: 1.6rem;
 
   opacity: 0;
-  animation: fadeInUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-  animation-delay: 0.35s;
 
   transition: text-shadow 0.3s ease-out, transform 0.3s ease-out;
   will-change: transform, text-shadow;
@@ -232,8 +226,6 @@ body {
   letter-spacing: 0.02em;
 
   opacity: 0;
-  animation: fadeInUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-  animation-delay: 0.50s;
 
   transition: color 0.3s ease-out, text-shadow 0.3s ease-out, transform 0.3s ease-out;
   will-change: transform, text-shadow;
@@ -267,8 +259,6 @@ body {
   max-width: 32ch;
 
   opacity: 0;
-  animation: fadeInUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-  animation-delay: 0.65s;
 
   transition: color 0.3s ease-out, text-shadow 0.3s ease-out, transform 0.3s ease-out;
   will-change: transform, text-shadow;
@@ -292,8 +282,6 @@ body {
 
   /* Slide in on load with same timing/easing as About Section */
   opacity: 0;
-  animation: heroEntrance 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
-  animation-delay: 0.25s;
   will-change: transform, opacity;
 }
 
@@ -1386,7 +1374,6 @@ body {
   .hero-portrait {
     padding-top: 2rem;
     padding-bottom: 4vh;
-    animation: heroEntrance 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
   }
 
   .hero-portrait img {
