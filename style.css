@@ -117,7 +117,7 @@ body {
   position: fixed;
   /* Shift slightly outward to prevent black viewport gaps during mouse move */
   inset: -20px;
-  background-image: url('images/HeroSectionBackground.png');
+  background-image: url('images/HeroSectionBackground.webp');
   background-size: cover;
   background-position: center 30%;
   background-repeat: no-repeat;
